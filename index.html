@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mellstroy Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #ffffff; /* Светлый фон как в примере */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #000;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background-color: #eee;
+            margin-bottom: 16px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 32px;
+        }
+
+        .links-container {
+            width: 100%;
+        }
+
+        .link-card {
+            display: block;
+            background-color: #f3f3f1; /* Серый цвет кнопок */
+            color: #000;
+            text-decoration: none;
+            margin-bottom: 12px;
+            padding: 18px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 500;
+            transition: transform 0.15s ease, background-color 0.2s ease;
+        }
+
+        .link-card:hover {
+            background-color: #e9e9e7;
+            transform: scale(1.01);
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Если хочешь добавить фото, замени src на ссылку на картинку -->
+        <img src="https://via.placeholder.com/96" alt="Profile" class="profile-pic">
+        
+        <h1>MELLSTROY GAME</h1>
+        <p class="description">Официальный ресурс</p>
+
+        <div class="links-container">
+            <a href="https://t.me/mellstroygame8881" class="link-card" target="_blank">
+                Наш Telegram Канал
+            </a>
+            
+            <!-- Дополнительные кнопки можно добавить по аналогии ниже -->
+            <!-- <a href="#" class="link-card">Другая ссылка</a> -->
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Mellstroy Game
+        </div>
+    </div>
+
+</body>
+</html>
